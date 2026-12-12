@@ -103,12 +103,12 @@ public class HavenoUtils {
     public static final int ARBITRATOR_ACK_TIMEOUT_SECONDS = 60;
 
     // configure fees
-    public static final boolean ARBITRATOR_ASSIGNS_TRADE_FEE_ADDRESS = true;
+    public static final boolean ARBITRATOR_ASSIGNS_TRADE_FEE_ADDRESS = false;
     public static final double PENALTY_FEE_PCT = 0.25; // charge 25% of security deposit for penalty
-    private static final double MAKER_FEE_PCT_CRYPTO = 0.0015;
-    private static final double TAKER_FEE_PCT_CRYPTO = 0.005;
-    private static final double MAKER_FEE_PCT_TRADITIONAL = 0.0015; // NOTE: cloned offers will only work across crypto and traditional currencies if they use the same maker fee
-    private static final double TAKER_FEE_PCT_TRADITIONAL = 0.0075;
+    private static final double MAKER_FEE_PCT_CRYPTO = 0.00;
+    private static final double TAKER_FEE_PCT_CRYPTO = 0.00;
+    private static final double MAKER_FEE_PCT_TRADITIONAL = 0.00; // NOTE: cloned offers will only work across crypto and traditional currencies if they use the same maker fee
+    private static final double TAKER_FEE_PCT_TRADITIONAL = 0.00;
     private static final double MAKER_FEE_FOR_TAKER_WITHOUT_DEPOSIT_PCT_CRYPTO = MAKER_FEE_PCT_CRYPTO + TAKER_FEE_PCT_CRYPTO; // can customize maker's fee when no deposit from taker
     private static final double MAKER_FEE_FOR_TAKER_WITHOUT_DEPOSIT_PCT_TRADITIONAL = MAKER_FEE_PCT_TRADITIONAL + TAKER_FEE_PCT_TRADITIONAL;
     public static final double MINER_FEE_TOLERANCE_FACTOR = 5.0; // miner fees must be within 5x of each other
@@ -577,7 +577,7 @@ public class HavenoUtils {
         case XMR_STAGENET:
             return "5B11hTJdG2XDNwjdKGLRxwSLwDhkbGg7C7UEAZBxjE6FbCeRMjudrpNACmDNtWPiSnNfjDQf39QRjdtdgoL69txv81qc2Mc";
         case XMR_MAINNET:
-            throw new RuntimeException("Mainnet fee address not implemented");
+            return "85L8m47rDyAVsYBugbt44JAnSp7rLFgjRZf2QY2xoVQDDMWdSN3gdRNckuYaQYiq8FiqaNSHw59upKYm15Sr51Xw42nnnWH";
         default:
             throw new RuntimeException("Unhandled base currency network: " + Config.baseCurrencyNetwork());
         }
