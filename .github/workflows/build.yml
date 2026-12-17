@@ -28,7 +28,7 @@ jobs:
       ATTACH_INSTALLERS: ${{ github.event_name == 'workflow_dispatch' && inputs.attach_installers || startsWith(github.ref, 'refs/tags/') || contains(github.event.head_commit.message, '[attach-installers]') }}
     strategy:
       matrix:
-        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-26-intel, macos-26, windows-2025]
+        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-26-intel, macos-15, windows-2025]
         include:
             - os: ubuntu-24.04
               arch: x86_64
@@ -36,7 +36,7 @@ jobs:
               arch: aarch64
             - os: macos-26-intel
               arch: x86_64
-            - os: macos-26
+            - os: macos-15
               arch: aarch64
             - os: windows-2025
               arch: x86_64
