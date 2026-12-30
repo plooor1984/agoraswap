@@ -13,10 +13,10 @@ on:
         description: 'Attach desktop installers to the run'
         type: boolean
         default: false
-  push:
-  pull_request:
-    paths-ignore:
-      - '**/README.md'
+  # push:
+  # pull_request:
+  #   paths-ignore:
+  #     - '**/README.md'
 
 jobs:
   build:

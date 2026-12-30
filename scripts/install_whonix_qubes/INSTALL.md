@@ -263,6 +263,9 @@ fi
 
 #### *NetVM (Scripted)*
 ##### In `dispXXXX` AppVM:
+
+Change boot mode to `PERSISTENT Mode - SYSMAINT Session` of qube sys-haveno and shut down sys-haveno if it is running.
+
 ```shell
 $ qvm-copy haveno/scripts/install_qubes/scripts/2-NetVM/2.0-haveno-netvm.sh
 ```
@@ -276,6 +279,8 @@ $ qvm-copy haveno/scripts/install_qubes/scripts/2-NetVM/2.0-haveno-netvm.sh
 ```shell
 % sudo zsh QubesIncoming/dispXXXX/2.0-haveno-netvm.sh
 ```
+
+Change back boot mode to `PERSISTENT Mode - USER Session` of sys-haveno.
 
 #### *NetVM (CLI)*
 ##### In `sys-haveno` NetVM:
@@ -291,6 +296,8 @@ $ qvm-copy haveno/scripts/install_qubes/scripts/2-NetVM/2.0-haveno-netvm.sh
 ```
 
 #### *AppVM (Scripted)*
+Change boot mode to `PERSISTENT Mode - SYSMAINT Session` of qube haveno and shut down haveno if it was running.
+
 ##### In `dispXXXX` AppVM:
 ```shell
 $ qvm-copy haveno/scripts/install_qubes/scripts/3-AppVM/3.0-haveno-appvm.sh
@@ -304,6 +311,7 @@ $ qvm-copy haveno/scripts/install_qubes/scripts/3-AppVM/3.0-haveno-appvm.sh
 ```shell
 % sudo zsh QubesIncoming/dispXXXX/3.0-haveno-appvm.sh
 ```
+Change back boot mode to `PERSISTENT Mode - USER Session` of AppVM haveno.
 
 #### *AppVM (CLI)*
 ##### In `haveno` AppVM:

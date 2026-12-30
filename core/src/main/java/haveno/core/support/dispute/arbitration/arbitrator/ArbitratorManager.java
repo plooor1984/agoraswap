@@ -78,7 +78,10 @@ public class ArbitratorManager extends DisputeAgentManager<Arbitrator> {
                     "02a1a458df5acf4ab08fdca748e28f33a955a30854c8c1a831ee733dca7f0d2fcd",
                     "0374dd70f3fa6e47ec5ab97932e1cec6233e98e6ae3129036b17118650c44fd3de");
         case XMR_MAINNET:
-            return List.of();
+            return List.of(
+                    "023940d170c8459ee3c480c2e96bceb2e1003fab44c1f18838d1e1b42218bff77e",
+                    "036e749ec6978e48288947e353a591ed8d50319962c44413b449f7a81c69eaf52a",
+                    "027c406fca3309745b14b515c93a56d3f3694844bcc7fe108e32b85190dca416ef");
         default:
             throw new RuntimeException("Unhandled base currency network: " + Config.baseCurrencyNetwork());
         }

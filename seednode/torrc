@@ -26,6 +26,7 @@
 # X'F6' Onion Service Invalid Address
 # X'F7' Onion Service Introduction Timed Out
 SocksPort 9050 OnionTrafficOnly ExtendedErrors
+SocksPort 9052
 
 ## Entry policies to allow/deny SOCKS requests based on IP address.
 ## First entry that matches wins. If no SocksPolicy is set, we accept

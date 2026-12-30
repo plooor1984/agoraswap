@@ -1,6 +1,7 @@
 pluginManagement {
     repositories {
         gradlePluginPortal()
+        maven { url = uri('https://maven-central.storage-download.googleapis.com/maven2/') }
         mavenCentral()
     }
     plugins {
@@ -11,9 +12,17 @@ pluginManagement {
     }
 }
 
+
 // Auto-provisions the Java toolchain (configured in build.gradle) via Foojay when a matching JDK is not already installed.
 plugins {
     id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+
+dependencyResolutionManagement {
+    repositories {
+        maven { url = uri('https://maven-central.storage-download.googleapis.com/maven2/') }
+        mavenCentral()
+    }
 }
 
 include 'proto'
